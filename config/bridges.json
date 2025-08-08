@@ -1,0 +1,20 @@
+{
+  "defaultProvider": "hashport",
+  "providers": {
+    "hashport": {
+      "baseUrl": "https://mainnet.api.hashport.network"
+    }
+  },
+  "allowlist": {
+    "assets": [
+      "USDC",
+      "USDT",
+      "HBAR"
+    ],
+    "chains": [
+      "hedera",
+      "ethereum",
+      "base"
+    ]
+  }
+}

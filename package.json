@@ -1,0 +1,26 @@
+{
+  "name": "aya-mcp-monorepo",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "pnpm -r run build",
+    "dev:hedera": "pnpm --filter hedera-mcp run dev",
+    "dev:evm": "pnpm --filter evm-mcp run dev",
+    "dev:bridge": "pnpm --filter bridge-mcp run dev",
+    "dev:nft": "pnpm --filter nft-mcp run dev"
+  },
+  "devDependencies": {
+    "@elizaos/cli": "^1.3.2",
+    "@types/node": "^20.0.0",
+    "dotenv": "^16.4.5",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.4"
+  },
+  "dependencies": {
+    "@elizaos/plugin-mcp": "1.0.7",
+    "@elizaos/plugin-openai": "1.0.9"
+  }
+}

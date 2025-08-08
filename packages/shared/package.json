@@ -1,0 +1,27 @@
+{
+  "name": "@aya/shared",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "exports": {
+    "./env": "./dist/env.js",
+    "./mcp-helpers": "./dist/mcp-helpers.js",
+    "./config": "./dist/config.js",
+    "./payments": "./dist/payments.js"
+  },
+  "scripts": {
+    "build": "tsc -p ./tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^16.4.5",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "ethers": "^6.15.0"
+  }
+}

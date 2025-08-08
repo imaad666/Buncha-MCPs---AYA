@@ -1,0 +1,17 @@
+{
+  "mode": "free",
+  "exemptions": [
+    "bridge_supported"
+  ],
+  "tokenGate": {
+    "network": "ethereum",
+    "tokenAddressOrId": "0x0000000000000000000000000000000000000000",
+    "minBalance": "1"
+  },
+  "payPerCall": {
+    "network": "ethereum",
+    "payTo": "0x0000000000000000000000000000000000000000",
+    "priceWei": "100000000000000"
+  }
+}
+

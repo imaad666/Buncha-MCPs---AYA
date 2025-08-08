@@ -1,0 +1,17 @@
+{
+  "networkFallback": "testnet",
+  "transfer": {
+    "defaultSender": "operator"
+  },
+  "hts": {
+    "defaultDecimals": 6,
+    "defaultInitialSupply": "0"
+  },
+  "saucerswap": {
+    "enabled": true,
+    "quoter": "0.0.<QUOTER_ID>",
+    "router": "0.0.<ROUTER_ID>",
+    "positionManager": "0.0.<NPM_ID>",
+    "defaultFee": 3000
+  }
+}
