@@ -1,5 +1,10 @@
 
-# Aya MCP Monorepo
+# Buncha MCPs - AYA Hackathon
+
+## By Team Ghost
+##TG: @thenotoriousimi
+##One Liner: with Buncha MCPs, your web3 problems are sorted
+
 
 Production-ready Model Context Protocol (MCP) servers for multi-chain DeFi workflows and ElizaOS integration.
 
